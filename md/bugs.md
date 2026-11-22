@@ -133,3 +133,9 @@ able to respond to questions reviewers might have. For patches
 touching more than on or two lines of code be sure to explain how you
 created the patch in enough detail to allow a reviewer to reproduce
 your patch using the tools you used.
+
+The Linux kernel development policy guides contain some useful advice
+on [coding
+assistants](https://docs.kernel.org/process/coding-assistants.html)
+and [tool-generated
+content](https://docs.kernel.org/process/generated-content.html).
