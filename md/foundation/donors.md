@@ -57,9 +57,7 @@ Donors
 -   `<a href="https://ilustat.com" rel="nofollow">ilustat (Portugal)</a>`{=html}
 -   Vladimir Benda (Slovakia)
 -   `<a href="https://www.b-data.io/" rel="nofollow">b-data GmbH (Switzerland)</a>`{=html}
--   `<a href="https://gilbertocamara.org/" rel="nofollow">Gilberto Camara (Brazil)</a>`{=html}
--   `<a href="https://amy17519.me/" rel="nofollow">Amy Tzu-Yu Chen (United States)</a>`{=html}
--   Richard COUSINEAU (Canada)
+-   Amy Tzu-Yu Chen (United States)
 -   Jeevaka Dassanayake (United States)
 -   David Feedman (United States)
 -   `<a href="https://tobias.fellinger.wien/" rel="nofollow">Tobias Fellinger (Austria)</a>`{=html}
@@ -77,7 +75,8 @@ Donors
 -   `<a href="https://www.instagram.com/ohccugm/" rel="nofollow">One Health Collaborating Center Universitas Gadjah Mada (Indonesia)</a>`{=html}
 -   Steve Martin (Canada)
 -   `<a href="https://www.linkedin.com/in/rudymartin/" rel="nofollow">Rudolph Martin (United States)</a>`{=html}
--   `<a href="http://www.stat.auckland.ac.nz" rel="nofollow">The University of Auckland, Statistics Department (New Zealand)</a>`{=html}
+-   Rees Morrison (United States)
+-   `<a href="https://www.stat.auckland.ac.nz/" rel="nofollow">The University of Auckland, Statistics Department (New Zealand)</a>`{=html}
 -   `<a href="https://minato.sip21c.org/" rel="nofollow">Minato Nakazawa (Japan)</a>`{=html}
 -   HMS Analytical Software GmbH (Germany)
 -   Kristhian Leandro Peña Cerón (Germany)
@@ -88,7 +87,7 @@ Donors
 -   Dr. Alfred Wagner (Germany)
 -   Roland Wedekind (France)
 -   Daniel Wollschläger (Germany)
--   `<a href="https://cran.r-project.org/web/packages/ham/index.html" rel="nofollow">Stephen Zuniga (United States)</a>`{=html}
+-   `<a href="https://CRAN.R-project.org/package=ham" rel="nofollow">Stephen Zuniga (United States)</a>`{=html}
 -   明彦 田中 (Japan)
 -   Biostatistics and Research Decision Sciences, Merck Research Laboratories, Kenilwort (United States)
 -   Estonian Genome Center, Tartu (Estonia)
@@ -103,12 +102,6 @@ Donors
 -   The Analytical Edge, Elackmans Bay (Australia)
 -   [Zurich R Courses, Zurich (Switzerland)](https://www.zhRcourses.uzh.ch)
 
-Supporting Benefactors
------------
-
-
--   Zubin Dowlaty (United States)
-
 Supporting Institutions
 -----------
 
@@ -120,7 +113,6 @@ Supporting Institutions
 -   Institute of Botany of the Czech Academy of Sciences, Pruhonice (Czechia)
 -   NIFU Nordic Institute for Studies in Innovation, Research and Education, Oslo (Norway)
 -   oikostat GmbH, Ettiswil (Switzerland)
--   Roseburg Forest Products, Springfield (United States)
 -   The University of Auckland, Statistics Department, Auckland (New Zealand)
 -   Universitätsspital Basel, Basel (Switzerland)
 -   University of Iowa, Iowa City (United States)
@@ -143,6 +135,7 @@ Supporting Members
 -   Patrick Baylis (Canada)
 -   Amit Behera (United States)
 -   Ashanka Beligaswatte (Australia)
+-   Mark Bentley (New Zealand)
 -   Daniel Bermúdez (Spain)
 -   Matthew Bhagat-Conway (United States)
 -   Chris Billingham (United Kingdom)
@@ -153,6 +146,7 @@ Supporting Members
 -   James Briggs (United States)
 -   Pina Brinker (Germany)
 -   Andreas Büttner (Germany)
+-   Gilberto Camara (Brazil)
 -   Robert Carnell (United States)
 -   Cédric Chambru (Switzerland)
 -   John Chandler (United States)
@@ -160,7 +154,6 @@ Supporting Members
 -   Michael Chirico (United States)
 -   William Chiu (United States)
 -   Tom Clarke (United Kingdom)
--   Thomas Collins (United States)
 -   Gerard Conaghan (United Kingdom)
 -   Giuseppe Corbelli (Italy)
 -   Rafael Costa (Brazil)
@@ -196,7 +189,6 @@ Supporting Members
 -   Jan Marvin Garbuszus (Germany)
 -   Eduardo García Galea (Spain)
 -   SUJOY GHOSH (United States)
--   YEHONATAN MORDECHAI GIDEON (Israel)
 -   Aurélien Ginolhac (Luxembourg)
 -   Brian Gramberg (Netherlands)
 -   Spencer Graves (United States)
@@ -208,7 +200,6 @@ Supporting Members
 -   James Harris (United States)
 -   Stefan Hartmann (Germany)
 -   Joe Harwood (United Kingdom)
--   Benedikt Haug (Netherlands)
 -   Takehiko Hayashi (Japan)
 -   Kieran Healy (United States)
 -   Gerold Hepp (Austria)
@@ -225,7 +216,7 @@ Supporting Members
 -   Christian Kampichler (Netherlands)
 -   Katharina Kesy (Germany)
 -   An Khuc (United States)
--   Mohammad Golam Kibria (United States)
+-   Gihun Kim (South Korea)
 -   JUNE KEE KIM (South Korea)
 -   Ziyad Knio (United States)
 -   Sebastian Koehler (Germany)
@@ -243,10 +234,12 @@ Supporting Members
 -   Rory Lawless (United States)
 -   Thierry Lecerf (Switzerland)
 -   Mauro Lepore (United States)
+-   Ben Leubsdorf (Puerto Rico)
 -   Thomas Levine (United States)
 -   Eric Lim (United Kingdom)
 -   Baoxiao Liu (Netherlands)
 -   David Luckett (Australia)
+-   Michael MacKenzie (United States)
 -   Mehrad Mahmoudian (Finland)
 -   Ivan Marino (Italy)
 -   Oliver Marugg (Switzerland)
@@ -310,18 +303,17 @@ Supporting Members
 -   Kai Streicher (Switzerland)
 -   ROBERT Szabo (Sweden)
 -   Koki Takayama (Japan)
--   Emi Tanaka (Australia)
 -   Jan Tarabek (Czechia)
 -   Tim Taylor (United Kingdom)
 -   Adrià Termes (Spain)
 -   Chris Toney (United States)
 -   Nicholas Turner (United States)
--   Derrick Um (United States)
 -   Philipp Upravitelev (Russian Federation)
 -   Robert van den Berg (Austria)
 -   Mark van der Loo (Netherlands)
 -   Frans van Dunné (Costa Rica)
 -   Vincent van Hees (Netherlands)
+-   Alejandro Verri Kozlowski (Argentina)
 -   Fred Viole (United States)
 -   Marcus Vollmer (Germany)
 -   Petr Waldauf (Czechia)
@@ -338,4 +330,4 @@ Supporting Members
 
 
 
-Last update: 2026-10-02
+Last update: 2026-12-15
