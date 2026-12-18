@@ -24,6 +24,8 @@ online [donation form](donations.html).
 Patrons
 -----------
 
+- `<a href="https://statistics.stanford.edu/people/john-chambers"   rel="nofollow">John Chambers, United States</a>`{=html}
+- `<a href="https://www.uwo.ca/stats/people/bios/duncan-murdoch.html"   rel="nofollow">Duncan Murdoch, Canada</a>`{=html}
 - `<a href="https://posit.co/" rel="nofollow">Posit Software, PBC, United States</a>`{=html}
 - `<a href="https://engineering.indeedblog.com/blog/2021/02/indeeds-foss-contributor-fund-2021-updates/" rel="nofollow">Indeed's FOSS Contributor Fund 2021</a>`{=html}
 - `<a href="https://www.r-project.org/gsoc.html" rel="nofollow">Google Summer of Code Team (Toby Dylan Hocking, Brian Peterson and Virgilio Gomez Rubio)</a>`{=html}
@@ -330,4 +332,4 @@ Supporting Members
 
 
 
-Last update: 2026-12-15
+Last update: 2026-12-18
